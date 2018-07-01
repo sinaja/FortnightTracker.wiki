@@ -1,4 +1,6 @@
 Welcome to the **FortnightTracker** wiki!
+# Folder structure for project
+Follow the guidelines for best practice detailed on this [link](http://docs.python-guide.org/en/latest/writing/structure/)
 # Unit Testing
 As the project expects developers to write unit tests, please install **pytest**
 # Code Coverage
