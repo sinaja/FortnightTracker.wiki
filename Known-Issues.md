@@ -1,0 +1,2 @@
+# If pylint fails to load the Requests module, after it's been pip installed,
+this probably means you need read this [page](https://donjayamanne.github.io/pythonVSCodeDocs/docs/troubleshooting_linting/) to understand the issue and how to solve it.
